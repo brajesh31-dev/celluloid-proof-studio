@@ -1,0 +1,2 @@
+# SEO and canonical routes
+src/content.json base drives project prefix, asset links, unique title, description, Open Graph and canonical for each route. Nine canonical routes appear exactly once in sitemap; custom404 is noindex and has no canonical. robots points to sitemap. All original study text and imagery read without script, bench hidden with a noscript message. No stock media, actual artist/client, film, reviews, events, product offers or other invented real-world structured data. Metadata describes the fictional design and bounded local sequence.
