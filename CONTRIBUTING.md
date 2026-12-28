@@ -1,0 +1,2 @@
+# Contributing
+Suggest a substantive original visual or behavioral change, describe source provenance and expected exact interaction. Edit source, regenerate site, run the complete static/model/synthetic/HTTP fixtures and actual existing Chrome where available. Preserve bounded frame IDs, exact interval semantics, unique visible metrics, content-versioned resources and native accessible controls. No copied frames, footage, audio, real data, autoplay, external submissions or fake verification.
